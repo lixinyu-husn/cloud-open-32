@@ -1,0 +1,17 @@
+fl=1291f118
+h=www.cloudflare.com
+ip=74.235.102.1
+ts=1798300712.000
+visit_scheme=https
+uag=Mozilla/5.0 cloud-offload
+colo=IAD
+sliver=050-tier1
+http=http/1.1
+loc=US
+tls=TLSv1.3
+sni=plaintext
+warp=off
+gateway=off
+rbi=off
+bext=off
+kex=X25519MLKEM768

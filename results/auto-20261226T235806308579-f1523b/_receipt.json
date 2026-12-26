@@ -1,0 +1,30 @@
+{
+  "id": "auto-20261226T235806308579-f1523b",
+  "status": "ok",
+  "started_at": "2026-12-26T15:58:32+00:00",
+  "finished_at": "2026-12-26T15:58:32+00:00",
+  "duration_sec": 0.02,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "fetch",
+    "keys": [
+      "urls"
+    ]
+  },
+  "files": [
+    {
+      "path": "fetch_000.txt",
+      "bytes": 246
+    },
+    {
+      "path": "index.json",
+      "bytes": 165
+    }
+  ],
+  "stdout_tail": "fetched 1 urls, ok=1",
+  "fetch_summary": {
+    "total": 1,
+    "ok": 1
+  }
+}
