@@ -1,0 +1,9 @@
+[
+  {
+    "url": "https://api.openalex.org/sources?per-page=1&page=1",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 22693,
+    "file": "fetch_000.txt"
+  }
+]
