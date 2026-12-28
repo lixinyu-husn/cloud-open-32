@@ -1,0 +1,27 @@
+{
+  "id": "omni-cog-lane-test-112704",
+  "status": "ok",
+  "started_at": "2026-12-28T11:27:28+00:00",
+  "finished_at": "2026-12-28T11:27:28+00:00",
+  "duration_sec": 0.02,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "COGNITION_SHARD.json",
+      "bytes": 78
+    },
+    {
+      "path": "job.py",
+      "bytes": 205
+    }
+  ],
+  "stdout_tail": "\n[stderr]\n/home/runner/work/cloud-open-32/cloud-open-32/results/omni-cog-lane-test-112704/job.py:3: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).\n  json.dump({\"status\":\"cognition_lane_ok\",\"at\":datetime.datetime.utcnow().isoformat(),\"ops\":32},open(os.path.join(out,\"COGNITION_SHARD.json\"),\"w\"))\n",
+  "exit_code": 0
+}
