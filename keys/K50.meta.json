@@ -1,0 +1,33 @@
+{
+  "key_id": "K50",
+  "generation": 1,
+  "salt": "22422d583fb20fdc2c56c173ad4f13eb",
+  "owner_name": "wxxl",
+  "owner_uid": "8ccc4b7f-cd5b-4412-a401-dafb5fb673d6",
+  "base_fp": "b10ebd60dc99",
+  "server_repo": "lixinyu-husn/cloud-open-32",
+  "envelope": "keys/K50-gen1.enc",
+  "cron": "49 */2 * * *",
+  "concurrency_group": "eternal-K50",
+  "triad_group": "GLOBAL-ARBITER",
+  "triad_role": "ARBITER",
+  "peers": [
+    "K01",
+    "K04",
+    "K07",
+    "K10",
+    "K13",
+    "K16",
+    "K19",
+    "K22",
+    "K25",
+    "K28",
+    "K31",
+    "K34",
+    "K37",
+    "K40",
+    "K43",
+    "K46"
+  ],
+  "credential_status": "active"
+}
