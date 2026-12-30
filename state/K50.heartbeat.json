@@ -1,1 +1,26 @@
-{"key_id": "K50", "status": "DEPLOYED", "at": "2026-12-30T09:22:33.662351+00:00"}
+{
+ "key_id": "K50",
+ "last_probe": "2026-12-30T18:08:25.860510+00:00",
+ "triad": "GLOBAL-ARBITER",
+ "role": "ARBITER",
+ "peers": [
+  "K01",
+  "K04",
+  "K07",
+  "K10",
+  "K13",
+  "K16",
+  "K19",
+  "K22",
+  "K25",
+  "K28",
+  "K31",
+  "K34",
+  "K37",
+  "K40",
+  "K43",
+  "K46"
+ ],
+ "credential_status": "active",
+ "envelope_sha256": "59cbd768cdaf5adc18ef6487b36270153ca7bdac8b23f63b8791f2543b7a6ab9"
+}
